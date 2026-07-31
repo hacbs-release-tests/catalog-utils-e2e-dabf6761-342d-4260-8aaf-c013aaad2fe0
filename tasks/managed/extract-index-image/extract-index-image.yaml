@@ -111,7 +111,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: extract-index-image
-      image: quay.io/konflux-ci/release-service-utils@sha256:5b51c188f7bf0f62d38a608295e41618ad2bb1346b5149c3bc78e897e5f1d6c7
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:952c5db3cfa8319aedc031126802e3b68473e3c4a412f526ca9e23ab488ea8ee
       computeResources:
         limits:
           memory: 128Mi
